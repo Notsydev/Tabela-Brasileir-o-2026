@@ -1,0 +1,43 @@
+body{
+    background-image: url('brasileirão.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+}
+.titulo{
+    font: 30px Impact, sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+.subtitulo{
+    font: 20px Impact, sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+table, th, td{
+    border: 2px solid #000000;
+    border-collapse: collapse;
+    box-shadow: 5px 5px 10px #000000;
+    background-color: #ffffff;
+}
+th, td{
+    padding: 8px;
+    text-align: center;
+}
+.libertadores{
+    color: #0000ff;
+}
+.pre-libertadores{
+    color: #00ddff;
+}
+.sul-americana{
+    color: #008f13;
+}
+.manteve{
+    color: #7b7b7b;
+}
+.rebaixados{
+    color: #ff0000;
+}
